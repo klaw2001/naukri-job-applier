@@ -1,0 +1,37 @@
+name: Something stopped working
+description: A step failed, or Naukri's page has changed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please leave out personal details:** pay, phone, email, resume, and screenshots that show them."
+  - type: textarea
+    id: tried
+    attributes:
+      label: What was the assistant trying to do?
+      placeholder: Answering the notice period question on a job with a chat panel
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+      description: Include the exact message on the page, if there was one.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date it happened
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: How do you use it?
+      options:
+        - Uploaded to an assistant app
+        - With a command-line agent
+        - The copy-paste prompt
+    validations:
+      required: true

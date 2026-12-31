@@ -1,0 +1,7 @@
+# Personal details: never commit these
+my-naukri-profile*
+*.pdf
+*.doc
+*.docx
+
+.DS_Store
